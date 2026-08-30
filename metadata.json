@@ -1,0 +1,6 @@
+{
+  "name": "CloudWasteGuard",
+  "description": "Multi-cloud infrastructure waste discovery, automated safe remediation, governance tracking, and verified savings performance billing for AWS, Azure, and GCP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
